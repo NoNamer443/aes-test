@@ -4,6 +4,6 @@
     font-size: 2rem;
 }
 #key-input {
-    width: 50vw;
+    width: min(34ch, 90vw);
     font-family: ui-monospace, "Consolas", "SF Mono", Menlo, Monaco, "Cascadia Mono", "Segoe UI Mono", "Roboto Mono", monospace;
 }
